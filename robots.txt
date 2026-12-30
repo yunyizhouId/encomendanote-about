@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://encomendanote.pages.dev/sitemap.xml
